@@ -590,3 +590,16 @@ footer h3 {
     border-radius: 12px;
     display: block;
 }
+.service-card {
+    width: 300px;
+    max-width: 100%;
+    overflow: hidden;
+    margin: 15px auto;
+}
+
+.service-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
